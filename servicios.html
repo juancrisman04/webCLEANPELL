@@ -1,0 +1,335 @@
+<!-- PÁGINA DE SERVICIOS - HTML -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - CLEAN PEL</title>
+    <link rel="stylesheet" href="servicios.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="imgCleanPel/logo_cleanpel_cromatico (4) (3).png" alt="CLEAN PEL Logo">
+            </a>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">LA EMPRESA</a>
+                <a href="productos.html" class="nav-link">PRODUCTOS</a>
+                <a href="servicios.html" class="nav-link active">SERVICIOS</a>
+                <a href="contactanos.html" class="nav-link">CONTÁCTANOS</a>
+            </nav>
+            <div class="social-buttons">
+                <a href="#" class="social-btn instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-btn whatsapp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content" data-aos="fade-right">
+            <h1>NUESTRO SERVICIOS</h1>
+            <p>En CleanPel acompañamos a nuestros clientes con un conjunto de servicios integrales que complementan la provisión de insumos de higiene y limpieza.</p>
+        </div>
+        <div class="hero-video" data-aos="fade-left">
+            <div class="video-placeholder">
+                <i class="fas fa-play-circle"></i>
+                <p>Ver Video Corporativo</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Principales -->
+    <section class="main-services">
+        <div class="container">
+            <h2>SERVICIOS ESPECIALIZADOS</h2>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>SERVICIO TÉCNICO Y DISPENSADORES</h3>
+                    <p>Servicios completos de limpieza para oficinas, edificios corporativos y centros comerciales.</p>
+                    <ul class="service-features">
+                        <li>Brindamos dispensadores en comodato.</li>
+                        <li>Realizamos la instalación sin cargo con nuestro propio equipo.</li>
+                        <li>Ofrecemos mantenimiento preventivo y correctivo en caso de fallas o revisiones necesarias.</li>
+                    </ul>
+                    <button class="btn-service" onclick="showServiceDetails('empresarial')">Ver Detalles</button>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <h3>ASESORAMIENTO PERSONALIZADO</h3>
+                    <p>Contamos con un equipo de asesores comerciales, asignados por zona o necesidad, que acompañan al cliente en la selección de los productos adecuados para su institución.
+                        Este asesoramiento incluye visitas presenciales, seguimiento telefónico y atención personalizada.</p>
+                    <button class="btn-service" onclick="showServiceDetails('hospitalaria')">Ver Detalles</button>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>CAPACITACIONES Y CHARLAS TÉCNICAS</h3>
+                    <p>Brindamos instancias de capacitación al personal de nuestros clientes, como:</p>
+                    <ul class="service-features">
+                        <li>Uso correcto de productos químicos.</li>
+                        <li>Instrucciones prácticas para recarga y mantenimiento de dispensadores.</li>
+                        <li>Charlas técnicas adaptadas a las necesidades de cada institución.</li>
+                    </ul>
+                    <button class="btn-service" onclick="showServiceDetails('industrial')">Ver Detalles</button>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>LOGÍSTICA Y DISTRIBUCIÓN</h3>
+                    <p>Disponemos de un equipo propio que garantiza:</p>
+                    <ul class="service-features">
+                        <li>Preparación y entrega de pedidos sin cargo en Rosario y alrededores.</li>
+                        <li>Logística confiable, puntual y organizada para asegurar un servicio eficiente.</li>
+                    </ul>
+                    <button class="btn-service" onclick="showServiceDetails('educativa')">Ver Detalles</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOGISTICA -->
+    <section class="logistics">
+        <div class="container">
+            <h2>NUESTRO PROCESO LOGÍSTICO</h2>
+            <div class="logistics-grid">
+                <div class="logistics-item" data-aos="slide-right">
+                    <div class="logistics-image">
+                        <img src="https://images.pexels.com/photos/4239119/pexels-photo-4239119.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Evaluación">
+                    </div>
+                    <div class="logistics-content">
+                        <div class="step-number">01</div>
+                        <h3>EVALUACIÓN INICIAL</h3>
+                        <p>Realizamos un diagnóstico integral de sus instalaciones, analizando:</p>
+                        <ul>
+                            <li>Cantidad de personal y consumo actual de insumos.</li>
+                            <li>Productos utilizados y oportunidades de ahorro.</li>
+                            <li>Estado de baños, cocinas y demas areas.</li>
+                            <li>necesidad de instalación o recambio de dispensadores.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="logistics-item reverse" data-aos="slide-left">
+                    <div class="logistics-image">
+                        <img src="https://images.pexels.com/photos/4239013/pexels-photo-4239013.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Planificación">
+                    </div>
+                    <div class="logistics-content">
+                        <div class="step-number">02</div>
+                        <h3>PLANIFICACIÓN ESTRATÉGICA</h3>
+                        <p>Con el asesor comercial, desarrollamos un cronograma detallado que incluye:</p>
+                        <ul>
+                            <li>Relevamiento de necesidades específicas.</li>
+                            <li>Presupuestos adaptados.</li>
+                            <li>Programación de entregas y reposiciones.</li>
+                            <li>Propuesta para elevar el valor de la higiene en cada institución.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="logistics-item" data-aos="slide-right">
+                    <div class="logistics-image">
+                        <img src="https://images.pexels.com/photos/4239091/pexels-photo-4239091.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Ejecución">
+                    </div>
+                    <div class="logistics-content">
+                        <div class="step-number">03</div>
+                        <h3>EJECUCIÓN PROFESIONAL</h3>
+                        <p>Nuestro equipo especializado se encarga de:</p>
+                        <ul>
+                            <li>Instalar dispensadores en caso de ser necesario.</li>
+                            <li>Poner en marcha el plan logístico.</li>
+                            <li>Coordinar las entregas de productos según lo acordado con el cliente.a</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="logistics-item reverse" data-aos="slide-left">
+                    <div class="logistics-image">
+                        <img src="https://images.pexels.com/photos/4239040/pexels-photo-4239040.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Control de Calidad">
+                    </div>
+                    <div class="logistics-content">
+                        <div class="step-number">04</div>
+                        <h3>CONTROL DE CALIDAD Y MEJORA CONTINUA</h3>
+                        <p>Implementamos rigurosos controles para garantizar la satisfacción:</p>
+                        <ul>
+                            <li>Formularios de post-instalación de dispensadores./li>
+                            <li>Encuestas de satisfacción general.</li>
+                            <li>Seguimiento semanal por parte del asesor comercial.</li>
+                            <li>Promociones dinámicas y propuestas de mejora continua.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VENTAJAS -->
+    <section class="advantages">
+        <div class="container">
+            <h2>¿POR QUE ELEGIR CLEAN PEL?</h2>
+            <div class="advantages-grid">
+                <div class="advantage-card" data-aos="zoom-in">
+                    <div class="advantage-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>RESPALDO TÉCNICO Y GARANTIAS</h3>
+                    <ul class="service-features">
+                        <li>Todos nuestros productos cuentan con fichas técnicas y hojas de seguridad.</li>
+                        <li>Nuestros servicios están respaldados por seguros de responsabilidad civil y garantías de calidad.</li>
+                        <li>Brindamos confianza y seguridad a cada institución que nos elige.</li>
+                    </ul>
+                </div>
+
+                <div class="advantage-card" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="advantage-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>EQUIPO CAPACITADO Y ASEGURADO</h3>
+                    <ul class="service-features">
+                        <li>Nuestro equipo recibe formación continua en protocolos de higiene y limpieza.</li>
+                        <li>Contamos  con la cobertura y seguros correspondientes para operar con tranquilidad.</li>
+                        <li>Asesoramiento profesional y cercano, adaptado a cada necesidad.</li>
+                    </ul>
+                </div>
+
+                <div class="advantage-card" data-aos="zoom-in" data-aos-delay="800">
+                    <div class="advantage-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>DISPONIBILIDAD Y RESPUESTA RÁPIDA</h3>
+                    <ul class="service-features">
+                        <li>Atención permanente, con disponibilidad  para emergencias .</li>
+                        <li>Flexibilidad en las entregas y en la atención de incidencias.</li>
+                    </ul>
+                </div>
+
+                <div class="advantage-card" data-aos="zoom-in" data-aos-delay="1000">
+                    <div class="advantage-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>INNOVACIÓN Y TECNOLOGÍA</h3>
+                    <ul class="service-features">
+                        <li>Incorporamos las últimas tecnologías en equipos y sistemas de gestión.</li>
+                        <li>Procesos optimizados que mejoran la eficiencia y la experiencia del cliente.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de Detalles de Servicio -->
+    <div class="modal" id="serviceModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeServiceModal()">&times;</span>
+            <div class="modal-body" id="serviceModalBody">
+                <!-- Contenido dinámico -->
+            </div>
+        </div>
+    </div>
+
+     <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CLEAN PEL</h3>
+                    <p>Soluciones profesionales de limpieza para empresas e instituciones.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Productos</h4>
+                    <ul>
+                        <li><a href="productos.html">Elite</a></li>
+                        <li><a href="productos.html">Wassington</a></li>
+                        <li><a href="productos.html">Royco</a></li>
+                        <li><a href="productos.html">Productos Varios</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="servicios.html">Servicios Especializados</a></li>
+                        <li><a href="servicios.html">Proceso Logístico</a></li>
+                        <li><a href="servicios.html">Consultoría</a></li>
+                        <li><a href="servicios.html">Capacitación</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-phone"></i>       +54 341 2 151 619</p>
+                    <p><i class="fas fa-envelope"></i>     ventas@cleanpel.com.ar</p>
+                    <p><i class="fas fa-map-marker-alt"></i>    Rosario, Argentina</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; JUAN BAUTISTA CRISMAN 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot">
+        <div class="chatbot-icon" onclick="toggleChat()">
+            <i class="fas fa-robot"></i>
+        </div>
+        <div class="chatbot-popup" id="chatPopup">
+            <div class="chat-header">
+                <h4>Preguntas Frecuentes</h4>
+                <span class="close-chat" onclick="toggleChat()">&times;</span>
+            </div>
+            <div class="chat-content">
+                <div class="faq-item" onclick="showAnswer(1)">
+                    <p>¿Hacemos repartos a todo el país?</p>
+                    <div class="answer" id="answer1">Sí, realizamos envíos a todo el territorio nacional con tiempos de entrega de 24-48 horas.</div>
+                </div>
+                <div class="faq-item" onclick="showAnswer(2)">
+                    <p>¿Qué servicios ofrecemos?</p>
+                    <div class="answer" id="answer2">Ofrecemos limpieza empresarial, mantenimiento, venta de productos y consultoría especializada.</div>
+                </div>
+                <div class="faq-item" onclick="showAnswer(3)">
+                    <p>¿Cuánto demoran en llevar los productos?</p>
+                    <div class="answer" id="answer3">Los productos se entregan en 24-48 horas en CABA y GBA, y 3-5 días en el interior.</div>
+                </div>
+                <div class="faq-item" onclick="showAnswer(4)">
+                    <p>¿Por dónde puedo hacer los pedidos?</p>
+                    <div class="answer" id="answer4">Puedes hacer pedidos por WhatsApp, email o a través de nuestro formulario de contacto.</div>
+                </div>
+                <div class="faq-item" onclick="showAnswer(5)">
+                    <p>¿Tienen un catálogo con todos los productos?</p>
+                    <div class="answer" id="answer5">Sí, puedes ver nuestro catálogo completo en la sección Productos de nuestra web.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="servicios.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+    AOS.init({
+    duration: 1000, // duración de la animación en milisegundos
+    once: true      // true = la animación ocurre solo una vez
+  });
+
+</script>
+
+</body>
+</html>
